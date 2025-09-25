@@ -1,0 +1,31 @@
+/*ESTILOS PARA LOS ENCABEZADOS*/
+header{
+    background-color: goldenrod;
+    padding: 20px;
+    text-align: center;
+    color: rgb(8, 97, 187);
+}
+/*Estilos para la barra de navegación*/
+nav a{
+    color: rgb(8, 97, 187);
+    margin: 0 15px;
+}
+nav a:hover{
+    color: chocolate;
+}
+/*Estilos para la sexxion principal*/
+.contenedor{
+    width: 98;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: goldenrod;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgb(8, 97, 187);
+}
+footer{
+    background-color: goldenrod;
+    color: rgb(8, 97, 187);
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
